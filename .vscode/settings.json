@@ -1,0 +1,16 @@
+{
+  "github.copilot.enable": {
+    "*": false
+  },
+  "editor.inlineSuggest.enabled": false,
+  "chat.agent.enabled": false,
+  "files.exclude": {
+    "server/ai/model": true
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.defaultProfile.osx": "bash",
+  "terminal.integrated.env.osx": {
+    "BASH_SILENCE_DEPRECATION_WARNING": "1"
+  },
+  "files.eol": "\n"
+}

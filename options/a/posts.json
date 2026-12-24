@@ -1,0 +1,304 @@
+{
+  "note": "Edge records: 7 has the longest title (80) and body (600); 13 has no tag; 18 has an accent and an apostrophe in its title; 21 has a helped number of 0; 26 is hidden.",
+  "posts": [
+    {
+      "id": 1,
+      "title": "Printer shows offline",
+      "body": "The printer says offline even though it is on and has paper. Turn the printer off and on, then remove it from the printer list on your laptop and add it again. It came back right away.",
+      "category": "Devices",
+      "tag": "printer",
+      "helped": 41,
+      "status": "shown",
+      "author": "pixelfixer"
+    },
+    {
+      "id": 2,
+      "title": "Laptop won't charge",
+      "body": "The charging light stays dark when the cable is in. Try a different outlet first, then look for a bent tip on the cable. Holding the power button for 30 seconds with the charger in fixed mine.",
+      "category": "Devices",
+      "tag": "battery",
+      "helped": 37,
+      "status": "shown",
+      "author": "cablecat"
+    },
+    {
+      "id": 3,
+      "title": "Forgot my school email password",
+      "body": "Use the reset link on the sign in page and pick the text message option. If the code never arrives, the front office can reset it for you in a few minutes.",
+      "category": "Accounts",
+      "tag": "reset",
+      "helped": 52,
+      "status": "shown",
+      "author": "bytesize"
+    },
+    {
+      "id": 4,
+      "title": "Paper jam in the library printer",
+      "body": "A sheet got stuck halfway and the tray light blinks orange. Open the back door and pull the stuck sheet out slowly with both hands. Pulling it from the front tears it and leaves bits inside.",
+      "category": "Devices",
+      "tag": "printer",
+      "helped": 29,
+      "status": "shown",
+      "author": "rebootrex"
+    },
+    {
+      "id": 5,
+      "title": "Wifi keeps dropping in class",
+      "body": "The connection drops every few minutes. Forget the network on your device, then join again and type the wifi password fresh. Sitting away from the microwave in the lab helped too.",
+      "category": "Network",
+      "tag": "wifi",
+      "helped": 33,
+      "status": "shown",
+      "author": "wifiwren"
+    },
+    {
+      "id": 6,
+      "title": "Phone storage is full",
+      "body": "Photos and old videos fill it up fast. Turn on cloud backup, then delete what is already backed up. Clearing the cache of your biggest apps freed two gigabytes for me.",
+      "category": "Devices",
+      "tag": "storage",
+      "helped": 24,
+      "status": "shown",
+      "author": "patchpal"
+    },
+    {
+      "id": 7,
+      "title": "Shared drive files open as read only copies, and my edits never reach the folder",
+      "body": "When I opened a file from the class shared drive it said read only, and every change I made went into a new copy in my own drive instead of the shared folder. My group never saw my work. The fix has three parts. First, check who owns the folder and ask them to give you editor access, not viewer access. Second, close the copy you made and open the file again from the shared folder itself, not from your recent files list, which can still point at the old copy. Third, if the file is a download from another app, convert it to the drive's own format so edits save in place for everyone. That worked.",
+      "category": "Apps",
+      "tag": "shared drive",
+      "helped": 18,
+      "status": "shown",
+      "author": "pixelfixer"
+    },
+    {
+      "id": 8,
+      "title": "Sign in codes go to my old phone",
+      "body": "My sign in codes went to a phone I no longer have. Ask the account helper at the front office to update the number, and bring your student ID.",
+      "category": "Accounts",
+      "tag": "codes",
+      "helped": 12,
+      "status": "shown",
+      "author": "cablecat"
+    },
+    {
+      "id": 9,
+      "title": "Bluetooth headphones won't pair",
+      "body": "Put the headphones in pairing mode by holding the button until the light flashes blue and red. Then remove the old pairing on your laptop and connect again.",
+      "category": "Devices",
+      "tag": "bluetooth",
+      "helped": 21,
+      "status": "shown",
+      "author": "bytesize"
+    },
+    {
+      "id": 10,
+      "title": "Video call has an echo",
+      "body": "Other people hear their own voice twice when they talk. Wear headphones, or turn your speaker volume down. Muting when you aren't talking stops it as well.",
+      "category": "Apps",
+      "tag": "audio",
+      "helped": 16,
+      "status": "shown",
+      "author": "rebootrex"
+    },
+    {
+      "id": 11,
+      "title": "Slow laptop at startup",
+      "body": "Too many apps open on their own when it starts. Open the startup list in settings and turn off the ones you don't need every day.",
+      "category": "Devices",
+      "tag": "speed",
+      "helped": 27,
+      "status": "shown",
+      "author": "wifiwren"
+    },
+    {
+      "id": 12,
+      "title": "Locked out after too many tries",
+      "body": "The account locks for 15 minutes after five wrong passwords. Wait it out instead of trying again, because each new try starts the timer over.",
+      "category": "Accounts",
+      "tag": "lockout",
+      "helped": 19,
+      "status": "shown",
+      "author": "patchpal"
+    },
+    {
+      "id": 13,
+      "title": "Website blocked on school wifi",
+      "body": "Some sites are blocked by the school filter on purpose. If you need one for class, ask your teacher to send a request to the tech office with the address.",
+      "category": "Network",
+      "helped": 14,
+      "status": "shown",
+      "author": "pixelfixer"
+    },
+    {
+      "id": 14,
+      "title": "Spreadsheet formula shows an error",
+      "body": "A cell shows a hash sign and a word instead of a number. Usually a cell the formula uses holds text, not a number. Click each one and fix the cell that is text.",
+      "category": "Apps",
+      "tag": "sheets",
+      "helped": 11,
+      "status": "shown",
+      "author": "cablecat"
+    },
+    {
+      "id": 15,
+      "title": "Screen is upside down",
+      "body": "A key combination turned the display over. Open display settings and set the orientation back to landscape. Turning on rotation lock stops it happening again.",
+      "category": "Devices",
+      "tag": "display",
+      "helped": 9,
+      "status": "shown",
+      "author": "bytesize"
+    },
+    {
+      "id": 16,
+      "title": "Can't join the class video meeting",
+      "body": "The join button does nothing. Update the meeting app, then sign out and sign back in with your school account instead of a personal one.",
+      "category": "Apps",
+      "tag": "meetings",
+      "helped": 23,
+      "status": "shown",
+      "author": "rebootrex"
+    },
+    {
+      "id": 17,
+      "title": "Hotspot not showing up",
+      "body": "Your phone hotspot is on but the laptop can't see it. Turn on the setting that makes the hotspot visible, and switch it to the 2.4 GHz band for older laptops.",
+      "category": "Network",
+      "tag": "hotspot",
+      "helped": 8,
+      "status": "shown",
+      "author": "wifiwren"
+    },
+    {
+      "id": 18,
+      "title": "Can't type é or ñ on the school laptop",
+      "body": "Accented letters for Spanish class. Add the Spanish keyboard in language settings, then switch keyboards with the shortcut. Holding a letter key also shows accents on some laptops.",
+      "category": "Devices",
+      "tag": "keyboard",
+      "helped": 13,
+      "status": "shown",
+      "author": "patchpal"
+    },
+    {
+      "id": 19,
+      "title": "App keeps crashing on open",
+      "body": "An app closes the moment it opens. Update it first. If it still crashes, clear its stored data, or remove it and install it again.",
+      "category": "Apps",
+      "tag": "crash",
+      "helped": 17,
+      "status": "shown",
+      "author": "pixelfixer"
+    },
+    {
+      "id": 20,
+      "title": "Calendar invite shows the wrong time",
+      "body": "The meeting looks an hour off. Check that the time zone in your calendar settings matches where you are, especially after a trip.",
+      "category": "Apps",
+      "tag": "calendar",
+      "helped": 6,
+      "status": "shown",
+      "author": "cablecat"
+    },
+    {
+      "id": 21,
+      "title": "Mouse cursor jumps around",
+      "body": "The cursor moves on its own. Clean the sensor under the mouse and use it on a plain surface, not glass. A low battery causes this too.",
+      "category": "Devices",
+      "tag": "mouse",
+      "helped": 0,
+      "status": "shown",
+      "author": "bytesize"
+    },
+    {
+      "id": 22,
+      "title": "Recover a deleted file",
+      "body": "A file you deleted is often still in the trash for 30 days. On the shared drive, open Trash, find the file and choose Restore.",
+      "category": "Apps",
+      "tag": "files",
+      "helped": 31,
+      "status": "shown",
+      "author": "rebootrex"
+    },
+    {
+      "id": 23,
+      "title": "Webcam shows a black screen",
+      "body": "Look for a small sliding cover over the camera first. Then make sure the browser is allowed to use the camera in its site settings.",
+      "category": "Devices",
+      "tag": "camera",
+      "helped": 22,
+      "status": "shown",
+      "author": "wifiwren"
+    },
+    {
+      "id": 24,
+      "title": "Ethernet port does nothing",
+      "body": "Plugging in the cable does nothing. Try another cable and another wall port. Some ports in the lab aren't connected to anything.",
+      "category": "Network",
+      "tag": "cable",
+      "helped": 4,
+      "status": "shown",
+      "author": "patchpal"
+    },
+    {
+      "id": 25,
+      "title": "Change a weak password",
+      "body": "Pick a long phrase of four random words you can remember. Change it from account settings, and never use the same one for another site.",
+      "category": "Accounts",
+      "tag": "passwords",
+      "helped": 26,
+      "status": "shown",
+      "author": "pixelfixer"
+    },
+    {
+      "id": 26,
+      "title": "A way around the school filter",
+      "body": "This fix was hidden by the desk lead because it pointed people at a way around the school filter, which breaks the school's rules.",
+      "category": "Network",
+      "tag": "filter",
+      "helped": 3,
+      "status": "hidden",
+      "author": "cablecat"
+    },
+    {
+      "id": 27,
+      "title": "Sound stopped working",
+      "body": "No sound comes from the speakers. Check the output device in sound settings, since plugging in headphones once can switch it. Then check the mute key.",
+      "category": "Devices",
+      "tag": "audio",
+      "helped": 20,
+      "status": "shown",
+      "author": "bytesize"
+    },
+    {
+      "id": 28,
+      "title": "Downloads folder is a mess",
+      "body": "Sort the folder by date and delete installers you already used. Make one folder per class and move your files there each Friday.",
+      "category": "Apps",
+      "tag": "files",
+      "helped": 7,
+      "status": "shown",
+      "author": "rebootrex"
+    },
+    {
+      "id": 29,
+      "title": "School account on a home computer",
+      "body": "Sign in through the browser instead of adding the account to the whole computer. That keeps your family's settings and your school files apart.",
+      "category": "Accounts",
+      "tag": "accounts",
+      "helped": 10,
+      "status": "shown",
+      "author": "wifiwren"
+    },
+    {
+      "id": 30,
+      "title": "Slow internet at home for homework",
+      "body": "Pages load slowly in the evening. Restart the router, sit closer to it, and pause big downloads on other devices while you work.",
+      "category": "Network",
+      "tag": "speed",
+      "helped": 15,
+      "status": "shown",
+      "author": "patchpal"
+    }
+  ]
+}

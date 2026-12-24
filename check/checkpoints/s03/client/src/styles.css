@@ -1,0 +1,50 @@
+:root {
+  --accent: #1d5fa8;
+  --accent-soft: #e8f1fb;
+  --bg: #ffffff;
+  --text: #1c1f24;
+  --muted: #5b6270;
+  --line: #d9dde3;
+  --card: #f8f9fb;
+  --error: #a3261c;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171c;
+    --text: #e8eaee;
+    --muted: #a3a9b5;
+    --line: #2f3540;
+    --card: #1c2027;
+    --error: #ff8a80;
+  }
+}
+body { margin: 0; background: var(--bg); }
+.app { max-width: 1100px; margin: 0 auto; padding: 0 16px 48px; }
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.brand .name { font-size: 1.5rem; font-weight: 700; color: var(--accent); text-decoration: none; }
+.tagline { margin: 4px 0 0; color: var(--muted); }
+.nav { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.nav a, .link { color: var(--accent); background: none; border: 0; font: inherit; cursor: pointer; padding: 0; }
+.who { font-weight: 600; }
+.intro { color: var(--muted); }
+.filters, .mode-switch { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; }
+button.on, button[type="submit"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+.card h2 { font-size: 1.05rem; margin: 6px 0; }
+.card h2 a, .result-list a { color: var(--text); }
+.category { margin: 0; font-size: 0.85rem; color: var(--accent); }
+.meta, .count, .snippet, .why, .hint { color: var(--muted); font-size: 0.9rem; }
+.post-form, .auth-form, .search-form { display: grid; gap: 10px; max-width: 560px; }
+label { display: grid; gap: 4px; font-weight: 600; }
+input, textarea, select { font: inherit; padding: 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+.error { color: var(--error); }
+.warning, .note { background: var(--accent-soft); color: var(--text); padding: 8px 12px; border-radius: 6px; }
+.result-list { padding-left: 20px; }
+.result-list li { margin-bottom: 12px; }
+.actions { display: flex; gap: 8px; }
+.dev-strip { position: fixed; left: 0; right: 0; bottom: 0; padding: 4px 12px; font-size: 0.8rem; background: #333; color: #eee; }

@@ -1,0 +1,32 @@
+{
+  "name": "members-board",
+  "private": true,
+  "type": "module",
+  "workspaces": ["client", "server"],
+  "engines": { "node": ">=22.22.0" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "ready": "node scripts/ready.mjs",
+    "check": "node check/check.mjs",
+    "option": "node scripts/option.mjs",
+    "mine": "node scripts/mine.mjs",
+    "save": "node scripts/save.mjs",
+    "sql": "node scripts/sql.mjs",
+    "try": "node scripts/try.mjs",
+    "lines": "node scripts/lines.mjs",
+    "db:reset": "node scripts/reset.mjs",
+    "checkpoint": "node scripts/checkpoint.mjs",
+    "test": "node --test \"test/*.test.js\"",
+    "kit": "node scripts/kit.mjs",
+    "guard": "node scripts/guard.mjs",
+    "index": "node scripts/index.mjs",
+    "rank": "node scripts/rank.mjs",
+    "compare": "node scripts/compare.mjs",
+    "case": "node scripts/case.mjs",
+    "score": "node scripts/score.mjs",
+    "sweep": "node scripts/sweep.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "31.0.1"
+  }
+}

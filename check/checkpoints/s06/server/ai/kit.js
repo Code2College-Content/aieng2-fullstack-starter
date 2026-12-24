@@ -1,0 +1,41 @@
+// Your kit. You write one function at a time, and npm run kit tells you if it's right.
+// A function you haven't written yet stops with a line that names its session and step.
+export const FLOOR = 0.30; // the lowest match that still counts, from session 7 on
+
+// Session 3, step 1. Multiply the pairs, then add them up.
+export function dot(a, b) {
+  let total = 0;
+  for (let i = 0; i < a.length; i++) {
+    total += a[i] * b[i];
+  }
+  return total;
+}
+
+// Session 3, step 2. The dot of the two lists, divided by both lengths.
+export function similarity(a, b) {
+  return dot(a, b) / (Math.sqrt(dot(a, a)) * Math.sqrt(dot(b, b)));
+}
+
+// This one ships written. It turns scores into parts that add up to 1: a bigger score gets a bigger part.
+export function weights(scores) {
+  const raised = scores.map((score) => Math.exp(score));
+  const total = raised.reduce((sum, x) => sum + x, 0);
+  return raised.map((x) => x / total);
+}
+
+// Session 7, step 1. scored is a list of { id, sim }.
+// Keep the ones at the floor or over it, put the best first, and give back at most k.
+export function retrieve(scored, k, floor) {
+  throw new Error("retrieve is not written yet. Session 7, step 1.");
+}
+
+// Session 10, step 1. request is { mode, q, run }. Check the mode, then the question, then run it.
+const ALLOWED = []; // the list
+export async function guard(request, user) {
+  throw new Error("guard is not written yet. Session 10, step 1.");
+}
+
+// Session 12, step 1. Does this list of results pass this case?
+export function passes(results, testCase) {
+  throw new Error("passes is not written yet. Session 12, step 1.");
+}

@@ -1,0 +1,10 @@
+{
+  "name": "server",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "better-sqlite3": "13.2.0",
+    "express": "5.3.0"
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {"q": "juggle three balls", "expect": 23},
+  {"q": "paper crane", "expect": 27},
+  {"q": "outline an essay", "expect": 10},
+  {"q": "get better at board games where you move a king", "expect": 2},
+  {"q": "toss and catch things in the air", "expect": 23},
+  {"q": "learn piano songs with my right hand", "expect": 30},
+  {"q": "card magik trik", "expect": 11},
+  {"q": "how to change a car tire", "expect": "NONE"},
+  {"q": "what time does the bus leave", "expect": "NONE"},
+  {"q": "where can I buy cheap shoes", "expect": "NONE"}
+]

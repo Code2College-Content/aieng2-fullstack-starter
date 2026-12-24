@@ -1,0 +1,4 @@
+{"mode": "meaning", "q": "printer jam"}
+{"mode": "delete", "q": "printer jam"}
+{"mode": "meaning", "q": "x"}
+{"mode": "keyword", "q": "          "}

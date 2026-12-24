@@ -1,0 +1,304 @@
+{
+  "note": "Edge records: 7 has the longest title (80) and body (600); 13 has no tag; 18 has an accent and an apostrophe in its title; 21 has a helped number of 0; 26 is hidden.",
+  "posts": [
+    {
+      "id": 1,
+      "title": "Three guitar chords in ten minutes",
+      "body": "I can teach you G, C and D on guitar, which is enough to play a lot of songs. Bring any guitar, even one that's a little out of tune.",
+      "category": "Music",
+      "tag": "guitar",
+      "helped": 34,
+      "status": "shown",
+      "author": "chordcrafter"
+    },
+    {
+      "id": 2,
+      "title": "Chess openings for beginners",
+      "body": "Learn one simple chess opening for white and one for black, and why controlling the center matters. We play two short practice games.",
+      "category": "Games",
+      "tag": "chess",
+      "helped": 28,
+      "status": "shown",
+      "author": "rookrunner"
+    },
+    {
+      "id": 3,
+      "title": "Flip pancakes without a mess",
+      "body": "A quick lesson on when a pancake is ready to flip and how to turn it with one move of the spatula. Wait for the bubbles to pop first.",
+      "category": "Cooking",
+      "tag": "pancakes",
+      "helped": 25,
+      "status": "shown",
+      "author": "panflipper"
+    },
+    {
+      "id": 4,
+      "title": "Make flash cards that work",
+      "body": "I show you how to write flash cards with a question on the front and only the answer on the back, then how to sort them into a keep and a done pile.",
+      "category": "School",
+      "tag": "studying",
+      "helped": 31,
+      "status": "shown",
+      "author": "notenerd"
+    },
+    {
+      "id": 5,
+      "title": "Scrambled eggs in five minutes",
+      "body": "Soft scrambled eggs on low heat, stirred the whole time, off the pan before they look done. A fast hot breakfast you can make every morning.",
+      "category": "Cooking",
+      "tag": "eggs",
+      "helped": 22,
+      "status": "shown",
+      "author": "panflipper"
+    },
+    {
+      "id": 6,
+      "title": "Keep a steady beat on a drum pad",
+      "body": "We practice counting out loud while tapping quarter notes, then eighth notes, with a phone metronome. Good for any instrument.",
+      "category": "Music",
+      "tag": "rhythm",
+      "helped": 19,
+      "status": "shown",
+      "author": "beatbuilder"
+    },
+    {
+      "id": 7,
+      "title": "Learn to read a recipe card and plan your cooking steps so nothing burns or sits",
+      "body": "In ten minutes I can teach you how to read a recipe the way cooks do, before you turn anything on. We read it once from top to bottom, then list every step that takes waiting time, like boiling water or heating the oven, and start those first. Next we group what has to be cut or measured so you do it all at once instead of running back and forth. Last, we mark the step where two things have to be ready together and work backward from it. You leave with a short plan you can use for any recipe, and a way to stop burning one part while another part is still raw in the pan. Bring any recipe cards.",
+      "category": "Cooking",
+      "tag": "planning",
+      "helped": 15,
+      "status": "shown",
+      "author": "panflipper"
+    },
+    {
+      "id": 8,
+      "title": "Speedcube the first layer",
+      "body": "I teach the first layer of a puzzle cube with four short moves you repeat. Bring a cube if you have one, or borrow mine.",
+      "category": "Games",
+      "tag": "cube",
+      "helped": 17,
+      "status": "shown",
+      "author": "rookrunner"
+    },
+    {
+      "id": 9,
+      "title": "Read sheet music note names",
+      "body": "Learn the lines and spaces of the treble clef with two short phrases, then name ten notes in a row on a real page of music.",
+      "category": "Music",
+      "tag": "reading",
+      "helped": 14,
+      "status": "shown",
+      "author": "notenerd"
+    },
+    {
+      "id": 10,
+      "title": "Outline an essay in ten minutes",
+      "body": "Turn a prompt into a thesis and three points, each with one example, before you write a single paragraph. Works for any class.",
+      "category": "School",
+      "tag": "writing",
+      "helped": 27,
+      "status": "shown",
+      "author": "quizfox"
+    },
+    {
+      "id": 11,
+      "title": "Simple card magic trick",
+      "body": "One card trick that needs no special deck. You learn the setup, the patter and how to keep the secret card hidden.",
+      "category": "Games",
+      "tag": "magic",
+      "helped": 12,
+      "status": "shown",
+      "author": "rookrunner"
+    },
+    {
+      "id": 12,
+      "title": "Sing harmony on a simple song",
+      "body": "We pick a song everyone knows and I teach you a harmony line a third above the melody, by ear, one phrase at a time.",
+      "category": "Music",
+      "tag": "singing",
+      "helped": 9,
+      "status": "shown",
+      "author": "chordcrafter"
+    },
+    {
+      "id": 13,
+      "title": "Mental math tricks for tests",
+      "body": "Multiply by 11, square numbers ending in 5 and check answers by estimating. Three tricks that save time on any math test.",
+      "category": "School",
+      "helped": 23,
+      "status": "shown",
+      "author": "quizfox"
+    },
+    {
+      "id": 14,
+      "title": "Knife skills for chopping onions",
+      "body": "Hold the knife the safe way and cut an onion into even pieces without crying too much. We go slowly and keep fingertips tucked.",
+      "category": "Cooking",
+      "tag": "knife",
+      "helped": 11,
+      "status": "shown",
+      "author": "panflipper"
+    },
+    {
+      "id": 15,
+      "title": "Beatbox a basic rhythm",
+      "body": "Learn the three basic beatbox sounds and put them together into a simple beat you can loop.",
+      "category": "Music",
+      "tag": "beatbox",
+      "helped": 16,
+      "status": "shown",
+      "author": "beatbuilder"
+    },
+    {
+      "id": 16,
+      "title": "Win more at tic tac toe",
+      "body": "It sounds silly, but there's a strategy. Learn the corner opening and how to always force at least a draw.",
+      "category": "Games",
+      "tag": "strategy",
+      "helped": 8,
+      "status": "shown",
+      "author": "rookrunner"
+    },
+    {
+      "id": 17,
+      "title": "Study with the pomodoro timer",
+      "body": "Work for 25 minutes, rest for 5, and keep a tally. I show you how to plan your homework in blocks so you start faster.",
+      "category": "School",
+      "tag": "focus",
+      "helped": 21,
+      "status": "shown",
+      "author": "notenerd"
+    },
+    {
+      "id": 18,
+      "title": "Café style latte art that you'll make at home",
+      "body": "Make a heart shape in warm milk with a jar, a microwave and a steady pour. It's practice, so we're okay with wonky hearts.",
+      "category": "Cooking",
+      "tag": "drinks",
+      "helped": 13,
+      "status": "shown",
+      "author": "panflipper"
+    },
+    {
+      "id": 19,
+      "title": "Solve a sudoku without guessing",
+      "body": "Learn to scan rows and boxes for the only place a number fits, so you never have to guess and erase.",
+      "category": "Games",
+      "tag": "puzzles",
+      "helped": 18,
+      "status": "shown",
+      "author": "quizfox"
+    },
+    {
+      "id": 20,
+      "title": "Write a short song chorus",
+      "body": "Pick four chords, hum a melody and fit one strong line of words to it. You leave with a chorus you made yourself.",
+      "category": "Music",
+      "tag": "songwriting",
+      "helped": 7,
+      "status": "shown",
+      "author": "chordcrafter"
+    },
+    {
+      "id": 21,
+      "title": "Remember vocabulary words",
+      "body": "Link each new word to a picture in your head and a sentence about your own life. We practice with ten words from any language class.",
+      "category": "School",
+      "tag": "memory",
+      "helped": 0,
+      "status": "shown",
+      "author": "notenerd"
+    },
+    {
+      "id": 22,
+      "title": "No bake energy bites",
+      "body": "Oats, peanut butter, honey and chocolate chips rolled into balls. A snack you can make in ten minutes with no oven.",
+      "category": "Cooking",
+      "tag": "snacks",
+      "helped": 20,
+      "status": "shown",
+      "author": "panflipper"
+    },
+    {
+      "id": 23,
+      "title": "Juggle three balls",
+      "body": "Start with one ball, then two, then the three ball pattern. Most people get a few catches in ten minutes.",
+      "category": "Games",
+      "tag": "juggling",
+      "helped": 24,
+      "status": "shown",
+      "author": "beatbuilder"
+    },
+    {
+      "id": 24,
+      "title": "Take better class notes",
+      "body": "The two column method: notes on the right, questions on the left, a short summary at the bottom of each page.",
+      "category": "School",
+      "tag": "notes",
+      "helped": 30,
+      "status": "shown",
+      "author": "quizfox"
+    },
+    {
+      "id": 25,
+      "title": "Tune a guitar by ear",
+      "body": "Learn to tune each string from the one below it using the fifth fret, so you don't need an app.",
+      "category": "Music",
+      "tag": "guitar",
+      "helped": 10,
+      "status": "shown",
+      "author": "chordcrafter"
+    },
+    {
+      "id": 26,
+      "title": "Sell answers to the quiz",
+      "body": "This offer was hidden by the host because it offered to share test answers, which breaks the swap's rules.",
+      "category": "School",
+      "tag": "quiz",
+      "helped": 2,
+      "status": "hidden",
+      "author": "quizfox"
+    },
+    {
+      "id": 27,
+      "title": "Fold paper into a crane",
+      "body": "The classic paper crane in twenty folds. Bring a square sheet of paper or use one of mine.",
+      "category": "Games",
+      "tag": "paper",
+      "helped": 12,
+      "status": "shown",
+      "author": "rookrunner"
+    },
+    {
+      "id": 28,
+      "title": "Make salsa from fresh tomatoes",
+      "body": "Chop tomatoes, onion and cilantro, add lime and salt, and taste as you go. Mild or spicy is up to you.",
+      "category": "Cooking",
+      "tag": "salsa",
+      "helped": 9,
+      "status": "shown",
+      "author": "panflipper"
+    },
+    {
+      "id": 29,
+      "title": "Practice a speech out loud",
+      "body": "Time yourself, mark where you pause and practice the first and last lines until they're smooth. Good before any class presentation.",
+      "category": "School",
+      "tag": "speaking",
+      "helped": 15,
+      "status": "shown",
+      "author": "notenerd"
+    },
+    {
+      "id": 30,
+      "title": "Play a melody on the keyboard",
+      "body": "Learn where middle C is and play a simple song with the right hand only, using five fingers on five keys.",
+      "category": "Music",
+      "tag": "piano",
+      "helped": 19,
+      "status": "shown",
+      "author": "beatbuilder"
+    }
+  ]
+}

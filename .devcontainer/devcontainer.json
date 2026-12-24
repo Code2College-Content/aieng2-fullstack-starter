@@ -1,0 +1,35 @@
+{
+  "name": "Members board",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "hostRequirements": {
+    "cpus": 2
+  },
+  "postCreateCommand": "npm install",
+  "forwardPorts": [
+    5173
+  ],
+  "portsAttributes": {
+    "5173": {
+      "label": "Your page",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ],
+      "settings": {
+        "github.copilot.enable": {
+          "*": false
+        },
+        "editor.inlineSuggest.enabled": false,
+        "chat.agent.enabled": false,
+        "files.exclude": {
+          "server/ai/model": true
+        }
+      }
+    }
+  }
+}

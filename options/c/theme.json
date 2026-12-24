@@ -1,0 +1,48 @@
+{
+  "option": "c",
+  "option_name": "Club Field Notes",
+  "name": "Club Field Notes",
+  "tagline": "Your club's how to notes in one place, so the next person doesn't start from zero.",
+  "intro": "Find how your club did it last time, or write down how you did it.",
+  "nouns": {
+    "post": "note",
+    "posts": "notes",
+    "member": "member",
+    "members": "members",
+    "organizer": "officer",
+    "number": "people this helped"
+  },
+  "categories": [
+    "Events",
+    "Fundraising",
+    "Equipment",
+    "Meetings"
+  ],
+  "colors": {
+    "accent": "#2f7d4f",
+    "accent_dark": "#93d9ac",
+    "soft": "#e9f5ee",
+    "soft_dark": "#1a3024"
+  },
+  "sample_question": "nobody showed up to our last event",
+  "sample_expect": 3,
+  "keyword_questions": [
+    "bake sale",
+    "projector",
+    "agenda",
+    "volcano"
+  ],
+  "apart_question": "sale bake",
+  "hidden_word": "hidden",
+  "hard_cases": [
+    {
+      "q": "what time is the car wash",
+      "expect": "NONE"
+    },
+    {
+      "q": "election",
+      "expect": 10
+    }
+  ],
+  "source": "Written for this course. Every name in it is made up."
+}

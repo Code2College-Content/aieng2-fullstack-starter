@@ -1,0 +1,48 @@
+{
+  "option": "a",
+  "option_name": "Fix It Desk",
+  "name": "Fix It Desk",
+  "tagline": "Fixes for the tech problems people keep hitting, written by the people who solved them.",
+  "intro": "Find a fix, or share one that worked for you.",
+  "nouns": {
+    "post": "fix",
+    "posts": "fixes",
+    "member": "helper",
+    "members": "helpers",
+    "organizer": "desk lead",
+    "number": "people this helped"
+  },
+  "categories": [
+    "Devices",
+    "Accounts",
+    "Network",
+    "Apps"
+  ],
+  "colors": {
+    "accent": "#1d5fa8",
+    "accent_dark": "#8cc0f5",
+    "soft": "#e8f1fb",
+    "soft_dark": "#17293d"
+  },
+  "sample_question": "my paper won't come out of the machine",
+  "sample_expect": 4,
+  "keyword_questions": [
+    "printer",
+    "wifi password",
+    "files",
+    "volcano"
+  ],
+  "apart_question": "password wifi",
+  "hidden_word": "hidden",
+  "hard_cases": [
+    {
+      "q": "my screen is cracked",
+      "expect": "NONE"
+    },
+    {
+      "q": "reset",
+      "expect": 3
+    }
+  ],
+  "source": "Written for this course. Every name in it is made up."
+}

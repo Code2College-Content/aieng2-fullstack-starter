@@ -1,0 +1,304 @@
+{
+  "note": "Edge records: 7 has the longest title (80) and body (600); 13 has no tag; 18 has an accent and an apostrophe in its title; 21 has a helped number of 0; 26 is hidden.",
+  "posts": [
+    {
+      "id": 1,
+      "title": "Bake sale setup checklist",
+      "body": "Get the table and the money box from the office the day before. Label every item with a price, bring change in small bills and keep a list of who baked what.",
+      "category": "Fundraising",
+      "tag": "bake sale",
+      "helped": 36,
+      "status": "shown",
+      "author": "boothbear"
+    },
+    {
+      "id": 2,
+      "title": "Reserve the projector for meetings",
+      "body": "The library projector has to be booked a week ahead with the form at the front desk. Pick it up 10 minutes early and test the cable with your laptop.",
+      "category": "Equipment",
+      "tag": "projector",
+      "helped": 22,
+      "status": "shown",
+      "author": "rosterrook"
+    },
+    {
+      "id": 3,
+      "title": "Get more people to come to events",
+      "body": "Post the flyer two weeks before and again two days before. Ask each member to bring one friend, and put the event on the school morning announcements.",
+      "category": "Events",
+      "tag": "turnout",
+      "helped": 41,
+      "status": "shown",
+      "author": "flyerfinch"
+    },
+    {
+      "id": 4,
+      "title": "Write a meeting agenda",
+      "body": "Three to five items, each with a time and one person who leads it. Send it the day before so people come ready, and stick to the times.",
+      "category": "Meetings",
+      "tag": "agenda",
+      "helped": 30,
+      "status": "shown",
+      "author": "minutesmoth"
+    },
+    {
+      "id": 5,
+      "title": "Sell tickets for the showcase",
+      "body": "Use a printed ticket with a number on it and a sheet that tracks every number sold. Two people count the money together at the end.",
+      "category": "Fundraising",
+      "tag": "tickets",
+      "helped": 19,
+      "status": "shown",
+      "author": "ticketowl"
+    },
+    {
+      "id": 6,
+      "title": "Take minutes people will read",
+      "body": "Write down decisions and who will do what by when. Skip who said what. Share them the same day while everyone still remembers.",
+      "category": "Meetings",
+      "tag": "minutes",
+      "helped": 25,
+      "status": "shown",
+      "author": "minutesmoth"
+    },
+    {
+      "id": 7,
+      "title": "Plan the end of year awards night so the room, the food and the speeches line up",
+      "body": "Our awards night ran long and the food went cold, so here is what we changed the next year. Book the room at least six weeks ahead and ask what time you have to be out, because that sets every other time. Order food for thirty minutes after doors open, not at the start, so it is still warm when people sit down. Give each speaker two minutes and send them the order of the night the week before. Print the award names on cards in the order they are given, and put one officer in charge of handing them over. Ask two members to stay after to clean up, and check the room against the list as you exit.",
+      "category": "Events",
+      "tag": "awards",
+      "helped": 17,
+      "status": "shown",
+      "author": "gavelgoat"
+    },
+    {
+      "id": 8,
+      "title": "Borrow the club camera",
+      "body": "Sign the camera out on the sheet in the supply closet, charge both batteries the night before and bring it back with the card emptied.",
+      "category": "Equipment",
+      "tag": "camera",
+      "helped": 13,
+      "status": "shown",
+      "author": "rosterrook"
+    },
+    {
+      "id": 9,
+      "title": "Run a car wash fundraiser",
+      "body": "Ask the school for the parking lot and a hose hookup, make big signs for the street and set a price for each car. Bring towels, buckets and sunscreen.",
+      "category": "Fundraising",
+      "tag": "car wash",
+      "helped": 24,
+      "status": "shown",
+      "author": "boothbear"
+    },
+    {
+      "id": 10,
+      "title": "Hold an election for officers",
+      "body": "Announce the positions two weeks before, let each candidate give a one minute speech and vote on paper. Two members who aren't running count the votes.",
+      "category": "Meetings",
+      "tag": "elections",
+      "helped": 20,
+      "status": "shown",
+      "author": "gavelgoat"
+    },
+    {
+      "id": 11,
+      "title": "Pack the supply bin after an event",
+      "body": "Put markers, tape and scissors back in the bin with the checklist taped to the lid. Write down anything that ran out so we buy it before next time.",
+      "category": "Equipment",
+      "tag": "supplies",
+      "helped": 11,
+      "status": "shown",
+      "author": "rosterrook"
+    },
+    {
+      "id": 12,
+      "title": "Plan a club field trip",
+      "body": "Pick the place a month ahead, get the permission form from the office and collect forms before you book the bus. Bring a list of phone numbers for adults only.",
+      "category": "Events",
+      "tag": "trips",
+      "helped": 15,
+      "status": "shown",
+      "author": "flyerfinch"
+    },
+    {
+      "id": 13,
+      "title": "Thank you notes for donors",
+      "body": "Write a short handwritten note within a week of the gift, say what the money paid for and have two officers sign it.",
+      "category": "Fundraising",
+      "helped": 9,
+      "status": "shown",
+      "author": "ticketowl"
+    },
+    {
+      "id": 14,
+      "title": "Set up the sound system",
+      "body": "Plug the mixer in first, then the speakers, then turn the volume up slowly. Test the microphone at the back of the room before people arrive.",
+      "category": "Equipment",
+      "tag": "sound",
+      "helped": 18,
+      "status": "shown",
+      "author": "boothbear"
+    },
+    {
+      "id": 15,
+      "title": "Welcome new members",
+      "body": "Give each new member a buddy for their first month and a one page sheet with meeting times and who to ask. Learn their names at the first meeting.",
+      "category": "Meetings",
+      "tag": "welcome",
+      "helped": 27,
+      "status": "shown",
+      "author": "minutesmoth"
+    },
+    {
+      "id": 16,
+      "title": "Make a flyer people notice",
+      "body": "One big line that says what it is, the day and the place, and a picture. Keep the rest short. Hang it at eye level near the lunch line.",
+      "category": "Events",
+      "tag": "flyers",
+      "helped": 23,
+      "status": "shown",
+      "author": "flyerfinch"
+    },
+    {
+      "id": 17,
+      "title": "Keep track of club money",
+      "body": "One sheet with the date, what came in, what went out and the balance after each line. An officer checks it every month with the advisor.",
+      "category": "Fundraising",
+      "tag": "budget",
+      "helped": 21,
+      "status": "shown",
+      "author": "ticketowl"
+    },
+    {
+      "id": 18,
+      "title": "Book the café room for Friday's socials",
+      "body": "The café room is free after school on Fridays. Ask the office by Wednesday and promise it will be clean by 5 o'clock.",
+      "category": "Events",
+      "tag": "rooms",
+      "helped": 12,
+      "status": "shown",
+      "author": "gavelgoat"
+    },
+    {
+      "id": 19,
+      "title": "Charge the walkie talkies",
+      "body": "Put all six on the charger the day before an event, and label each one with a number so we know who has which.",
+      "category": "Equipment",
+      "tag": "radios",
+      "helped": 6,
+      "status": "shown",
+      "author": "rosterrook"
+    },
+    {
+      "id": 20,
+      "title": "Run a meeting that ends on time",
+      "body": "Start on time even if people are missing, keep a timer on the agenda items and park off topic ideas in a list for next time.",
+      "category": "Meetings",
+      "tag": "timing",
+      "helped": 26,
+      "status": "shown",
+      "author": "minutesmoth"
+    },
+    {
+      "id": 21,
+      "title": "Clean up after a big event",
+      "body": "Split the room into zones and give each person one zone. Stack chairs last, and take a photo of the room when it looks the way you found it.",
+      "category": "Events",
+      "tag": "cleanup",
+      "helped": 0,
+      "status": "shown",
+      "author": "boothbear"
+    },
+    {
+      "id": 22,
+      "title": "Ask local shops for donations",
+      "body": "Go in person with a short letter that says what the club does and what you need. Ask for the manager, and say thank you even when they say no.",
+      "category": "Fundraising",
+      "tag": "donations",
+      "helped": 16,
+      "status": "shown",
+      "author": "ticketowl"
+    },
+    {
+      "id": 23,
+      "title": "Fix a jammed laminator",
+      "body": "Turn it off and let it cool, then use the reverse button to back the sheet out. Never pull the plastic from the front.",
+      "category": "Equipment",
+      "tag": "laminator",
+      "helped": 5,
+      "status": "shown",
+      "author": "rosterrook"
+    },
+    {
+      "id": 24,
+      "title": "Plan the club calendar for a semester",
+      "body": "Put school breaks and test weeks on first, then pick one event a month and one meeting a week. Share it with every member in the first week.",
+      "category": "Meetings",
+      "tag": "calendar",
+      "helped": 19,
+      "status": "shown",
+      "author": "gavelgoat"
+    },
+    {
+      "id": 25,
+      "title": "Set up a club table at the fair",
+      "body": "Bring a sign, a sign up sheet and something people can try in thirty seconds. Stand in front of the table, not behind it.",
+      "category": "Events",
+      "tag": "fair",
+      "helped": 14,
+      "status": "shown",
+      "author": "flyerfinch"
+    },
+    {
+      "id": 26,
+      "title": "Skip paying for event tickets",
+      "body": "This note was hidden by an officer because it showed a way to get into events without paying, which breaks the club's rules.",
+      "category": "Events",
+      "tag": "tickets",
+      "helped": 3,
+      "status": "hidden",
+      "author": "ticketowl"
+    },
+    {
+      "id": 27,
+      "title": "Order club shirts",
+      "body": "Collect sizes and money on one sheet first, then order. Add five extra shirts in medium for new members who join later.",
+      "category": "Fundraising",
+      "tag": "shirts",
+      "helped": 13,
+      "status": "shown",
+      "author": "boothbear"
+    },
+    {
+      "id": 28,
+      "title": "Store banners so they don't crease",
+      "body": "Roll banners around a cardboard tube with the printed side out, and keep them standing in the corner of the closet.",
+      "category": "Equipment",
+      "tag": "banners",
+      "helped": 8,
+      "status": "shown",
+      "author": "rosterrook"
+    },
+    {
+      "id": 29,
+      "title": "Vote on a decision quickly",
+      "body": "Read the choice out loud, give one minute for each side, then vote with hands up. Write the result in the minutes right away.",
+      "category": "Meetings",
+      "tag": "voting",
+      "helped": 11,
+      "status": "shown",
+      "author": "minutesmoth"
+    },
+    {
+      "id": 30,
+      "title": "Host a game night",
+      "body": "Ask members to bring two games each, set up tables by game and keep snacks away from the boards. Start a sign up sheet for the next one.",
+      "category": "Events",
+      "tag": "games",
+      "helped": 22,
+      "status": "shown",
+      "author": "flyerfinch"
+    }
+  ]
+}

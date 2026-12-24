@@ -1,0 +1,48 @@
+{
+  "option": "b",
+  "option_name": "Skill Swap",
+  "name": "Skill Swap",
+  "tagline": "Members post what they can teach in ten minutes and what they want to learn.",
+  "intro": "Find something small to learn, or offer something you can teach.",
+  "nouns": {
+    "post": "offer",
+    "posts": "offers",
+    "member": "member",
+    "members": "members",
+    "organizer": "host",
+    "number": "people who tried it"
+  },
+  "categories": [
+    "Music",
+    "Games",
+    "Cooking",
+    "School"
+  ],
+  "colors": {
+    "accent": "#8a3fb3",
+    "accent_dark": "#d3a6f0",
+    "soft": "#f4ebfa",
+    "soft_dark": "#2c1d36"
+  },
+  "sample_question": "I want to make a quick breakfast before school",
+  "sample_expect": 5,
+  "keyword_questions": [
+    "guitar",
+    "chess opening",
+    "notes",
+    "volcano"
+  ],
+  "apart_question": "opening chess",
+  "hidden_word": "breaks",
+  "hard_cases": [
+    {
+      "q": "where can I watch a chess match",
+      "expect": "NONE"
+    },
+    {
+      "q": "steady beat",
+      "expect": 6
+    }
+  ],
+  "source": "Written for this course. Every name in it is made up."
+}

@@ -1,0 +1,12 @@
+[
+  {"q": "write a meeting agenda", "expect": 4},
+  {"q": "order club shirts", "expect": 27},
+  {"q": "charge the walkie talkies", "expect": 19},
+  {"q": "running for club vice president", "expect": 10},
+  {"q": "keep records of what was decided", "expect": 6},
+  {"q": "roll up the big printed signs", "expect": 28},
+  {"q": "laminater is stuck", "expect": 23},
+  {"q": "how to train a puppy", "expect": "NONE"},
+  {"q": "what is the capital of France", "expect": "NONE"},
+  {"q": "best song to play at a wedding", "expect": "NONE"}
+]

@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "title": "Clean a sticky keyboard",
+      "body": "Turn it over and tap it, then wipe each key with a damp cloth. Let it dry for an hour before you plug it back in.",
+      "category": "Devices"
+    },
+    {
+      "title": "Group doc says I can only comment",
+      "body": "The owner shared it with comment access. Ask them to make you an editor, then reload the page.",
+      "category": "Apps"
+    },
+    {
+      "title": "Stuck on the guest network",
+      "body": "My laptop keeps joining the guest wifi. Forget the guest network, then join the school one and sign in again.",
+      "category": "Network"
+    }
+  ]
+}

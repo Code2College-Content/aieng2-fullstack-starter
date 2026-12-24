@@ -1,0 +1,12 @@
+[
+  {"q": "laptop won't charge", "expect": 2},
+  {"q": "webcam black screen", "expect": 23},
+  {"q": "recover a deleted file", "expect": 22},
+  {"q": "my battery never fills up when the cable is in", "expect": 2},
+  {"q": "everyone hears themselves twice when I talk", "expect": 10},
+  {"q": "the display turned sideways", "expect": 15},
+  {"q": "bluetooth headphnes wont pair", "expect": 9},
+  {"q": "what should I eat for lunch", "expect": "NONE"},
+  {"q": "how to train a puppy", "expect": "NONE"},
+  {"q": "who won the basketball game", "expect": "NONE"}
+]
